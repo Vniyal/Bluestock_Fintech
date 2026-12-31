@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+sqlalchemy
+matplotlib
+seaborn
+plotly
+kaleido
+nbformat
+jupyter
+pymupdf
